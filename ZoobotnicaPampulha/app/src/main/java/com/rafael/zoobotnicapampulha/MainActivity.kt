@@ -23,7 +23,7 @@ class MainActivity : AppCompatActivity() {
         val btnTelefone = findViewById<Button>(R.id.btnTelefonar)
 
         btnTelefone.setOnClickListener { v ->
-            val ligar = Intent(Intent.ACTION_CALL)
+            val ligar = Intent(Intent.ACTION_DIAL)
             ligar.data = Uri.parse("tel:3134298750")
             startActivity(ligar)
         }
