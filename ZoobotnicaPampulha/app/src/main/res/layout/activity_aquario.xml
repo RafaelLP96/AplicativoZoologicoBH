@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#388E3C"
+    tools:context=".Aquario">
+
+    <Button
+        android:id="@+id/btnVoltar4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Voltar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="410dp"
+        android:layout_height="334dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/aquario" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:text="Inaugurado em 5 de março de 2010, o Aquário da Bacia do Rio São Francisco foi fruto de uma parceria entre a Prefeitura de Belo Horizonte e o Ministério do Meio Ambiente, representando com precisão a vida que habita o rio São Francisco, um dos mais importantes do país.\n
+        Com uma variedade de tamanhos de aquários, destaca-se o aquário de 450 mil litros de água, que recria de maneira cenográfica tanto a margem quanto o fundo do Velho Chico. A proposta tem como um dos objetivos ser um espaço de conscientização sobre a biodiversidade aquática e a relação entre o ser humano, a fauna e a flora do rio.\n
+        Dentre as espécies nativas, destacam-se alguns dos peixes mais emblemáticos do Velho Chico, como o dourado, o curimatã, o matrinxã, o piau, o pacamã, o cascudo, o lambari, o pacu, a curimba, a piaba, o surubim e a pirambeba. Esses peixes desempenham papéis cruciais no ecossistema aquático, desde o equilíbrio das populações de outras espécies até a manutenção da qualidade da água. Além dos nativos, o espaço também apresenta exemplares de espécies exóticas, como a carpa, a tilápia, o pacu-caranha e o tamboatá, que ajudam a ampliar o conhecimento do visitante sobre a diversidade de vida que pode ser encontrada em ambientes aquáticos diferentes do Velho Chico."
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

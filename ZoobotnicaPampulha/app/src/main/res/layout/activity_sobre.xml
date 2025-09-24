@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#388E3C"
+    tools:context=".sobre">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintBottom_toTopOf="@+id/textView3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnVoltar"
+        app:srcCompat="@drawable/elefantes" />
+
+    <Button
+        android:id="@+id/btnVoltar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Voltar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="388dp"
+        android:layout_height="378dp"
+        android:layout_marginStart="13dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="21dp"
+        android:text="
+        O zoológico de Belo Horizonte é um dos destinos favoritos das famílias belo horizontinas. Lá é possível fazer um passeio 3 em 1: o zoológico, o aquário e o jardim botânico. Com uma área imensa e inúmeras atividades, é o tipo de passeio que facilmente ocupa um dia inteiro – perfeito para quem busca lazer ao ar livre.\n
+        Curiosamente, apesar de ser um dos principais pontos turísticos da cidade, muita gente da própria capital mineira nunca visitou o zoológico. E o mesmo acontece com turistas que vêm à Belo Horizonte: acabam deixando essa atração incrível de fora do roteiro, sem saber o que estão perdendo.
+        \n
+        O zoológico de BH é mais antigo do que muitos imaginam, ele foi fundado em 25 de janeiro de 1959. O então chamado chamado “Parque Zoo-Botânico de Belo Horizonte” existiu no papel por vários anos até ser de fato instalado numa grande área verde da Pampulha, onde permanece até hoje.\n
+        O zoológico sobreviveu por muitos anos de doações. Só nas décadas de 70 e 80 foi possível levar melhorias efetivas ao local, o que trouxe mais conforto para os animais, funcionários e visitantes. A modernização do espaço incluiu a reforma da maioria dos recintos, a recuperação de áreas verdes do local e a construção da portaria da Pampulha."
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

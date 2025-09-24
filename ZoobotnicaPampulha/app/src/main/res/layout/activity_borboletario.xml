@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".borboletario">
+
+
+    <Button
+        android:id="@+id/btnVoltar2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Voltar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="412dp"
+        android:layout_height="221dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnVoltar2"
+        app:srcCompat="@drawable/borboletario" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="6dp"
+        android:text="O Borboletário do Jardim Zoológico de Belo Horizonte foi criado em 1996, tornando-se o primeiro borboletário público do país. Uma sensação bem diferente é experimentada pelo visitante ao entrar nele, pois trata-se do único recinto em que as pessoas podem ficar rodeadas por borboletas e mariposas e ter a impressão de estar em meio a um jardim de cores suspensas. É um espaço contemplativo onde esses animais vivem em harmonia com as plantas e as pessoas.\n
+        Essa experiência extraordinária pode ser vivenciada durante as atividades educativas que acontecem no espaço e que são divididas em dois momentos. No primeiro, os participantes assistem a um vídeo sobre o ciclo de vida e hábitos das borboletas e mariposas, além de receberem instruções sobre uma visitação responsável (obrigatório para proteger os animais). Posteriormente, o público é encaminhado para o Viveiro de Exposição (área com 100 m² x 5 m de altura), no qual adultos e crianças têm a oportunidade de observar, aproximadamente, 1.000 animais de 20 espécies diferentes.\n
+        O Borboletário é um importante espaço para o desenvolvimento de ações de educação ambiental voltadas para a conservação da fauna e também motivo de reflexão sobre a importância da conservação e da manutenção dos ambientes naturais para se alcançar o equilíbrio entre os seres.\n
+        A visita ao Borboletário é gratuita. É necessário, porém, comprar ingresso de acesso ao Zoológico. As instituições públicas têm direito à gratuidade da entrada e deve solicitá-la pelo Portal de Serviços da PBH."
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView3" />
+</androidx.constraintlayout.widget.ConstraintLayout>

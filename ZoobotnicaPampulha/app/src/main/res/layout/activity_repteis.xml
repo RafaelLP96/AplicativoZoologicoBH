@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".repteis">
+
+    <Button
+        android:id="@+id/btnVoltar3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Voltar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="423dp"
+        android:layout_height="231dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnVoltar3"
+        app:srcCompat="@drawable/repteis" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="19dp"
+        android:text="Inaugurada em 1996, a Casa de Répteis do Jardim Zoológico da Fundação Zoo-Botânica de Belo Horizonte (FZB-BH) foi planejada para abrigar uma grande variedade de animais, como serpentes (peçonhentas e não peçonhentas), quelônios (tigres d’água, aperemas, muçuãs e cágados) e lagartos, tornando-se um excelente lugar para se conhecer mais sobre as características e hábitos desses animais.\n
+        A casa ocupa uma área de 160 m² e tem 21 recintos, dos quais 15 estão localizados na estrutura principal e outros seis, construídos no entorno. Esses anexos foram cuidadosamente planejados para abrigar uma iguana, os quelônios e os grandes répteis: monitor-do-nilo, píton-reticulada, sucuri-amarela e píton-albina. Além disso, a seção de répteis e anfíbios da FZB-BH conta com outros quatro recintos localizados próximo ao Borboletário onde estão em exposição cágados de barbicha, jacarés-de-papo-amarelo, jabutis, tartaruga-da-amazônia, tigres d’água e tracajás.\n
+        Atualmente, o acervo de répteis da FZB conta com 258 indivíduos de 26 espécies, sendo que 155 deles são de 18 espécies nativas e outros 103 são de oito espécies exóticas. Entre os destaques estão as serpentes de grande porte, os jacarés e também os lagartos. Todos esses animais merecem um olhar especial por parte daqueles que trabalham com a conservação da natureza e também do público visitante."
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView4" />
+</androidx.constraintlayout.widget.ConstraintLayout>
